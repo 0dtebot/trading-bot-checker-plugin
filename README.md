@@ -45,6 +45,15 @@ Leave it empty to use the free check only. Never paste the key into the chat.
 - Any MCP client: add the HTTP server `https://mcp.0dtebot.com/mcp`, for example
   `claude mcp add --transport http 0dtebot https://mcp.0dtebot.com/mcp`.
 
+## Offline CLI (no AI needed)
+
+```bash
+pip install trading-bot-checker
+trading-bot-checker path/to/your/bot
+```
+
+Open source, standard library only, runs offline: it reads your code, never runs it, and sends nothing. Source: https://github.com/0dtebot/trading-bot-checker
+
 ## What the plugin will never do
 
 Change your strategy, turn on live trading, place or cancel orders, send your code anywhere, or move your secrets.
