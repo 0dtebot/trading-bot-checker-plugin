@@ -27,5 +27,8 @@
       "required": false,
       "default": ""
     }
-  }
+  },
+  "supportUrl": "https://0dtebot.com/about",
+  "documentationUrl": "https://0dtebot.com/connect-your-ai",
+  "termsOfServiceUrl": "https://0dtebot.com/terms"
 }
