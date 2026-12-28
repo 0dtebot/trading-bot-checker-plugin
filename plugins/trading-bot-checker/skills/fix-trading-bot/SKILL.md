@@ -30,8 +30,8 @@ plugin settings. `kit_info` and `kit_setup_help` work without a key.
 
 Call `kit_start` first. If it is not in your tool list, or it returns `"error": "license_required"` (or another
 license error), stop and tell the user that this optional skill is not set up on their machine and that the setup
-steps are in the plugin README. Do not quote prices or links, and do not push; offer to explain the fixes from the
-check report instead.
+steps are in the plugin README. Do not quote prices or links, and do not push. Without the license, do not write fix
+code or fix steps; you may explain what each finding means and why it matters.
 ## Steps
 
 1. If no fresh check exists in this conversation, run the `check-trading-bot` steps first (read-only).
