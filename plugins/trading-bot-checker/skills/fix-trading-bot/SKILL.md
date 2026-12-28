@@ -1,6 +1,6 @@
 ---
 name: fix-trading-bot
-description: Paid Repair Kit autopilot for the user's own Python trading bot. Needs a Repair Kit license key in the TBC_LICENSE_KEY environment variable; then follows the kit_start plan from the 0dtebot MCP server to fix safety problems (exits, reconciliation, order handling, secrets) one at a time with tests, without touching the strategy or enabling live trading.
+description: Optional step-by-step fixer for the user's own Python trading bot. Needs a license key in the TBC_LICENSE_KEY environment variable; then follows the kit_start plan from the 0dtebot MCP server to fix safety problems (exits, reconciliation, order handling, secrets) one at a time with tests, without touching the strategy or enabling live trading.
 when_to_use: The user asks to fix, repair or harden their own trading bot after a check, or mentions the Repair Kit or a license key.
 argument-hint: "[path to the bot folder or main file]"
 disable-model-invocation: true
@@ -29,16 +29,9 @@ only when a valid license key is sent in the `X-License-Key` header. This plugin
 variable `TBC_LICENSE_KEY`. `kit_info` and `kit_setup_help` work without a key.
 
 Call `kit_start` first. If it is not in your tool list, or it returns `"error": "license_required"` (or another
-license error), call `kit_info` for the current price and buy link, then stop and tell the user:
-
-- Buy the Repair Kit at https://0dtebot.com/trading-bot-checker and copy the license key.
-- Set it in the shell that starts Claude Code, then restart Claude Code:
-  - macOS/Linux: `export TBC_LICENSE_KEY="your-key"` (add to `~/.zshrc` or `~/.bashrc` to keep it)
-  - Windows PowerShell: `setx TBC_LICENSE_KEY "your-key"` then open a new terminal
-- Check with `/mcp` that the `0dtebot` server is connected, then run `/fix-bot` again.
-
-Do not ask the user to paste the key into the chat.
-
+license error), stop and tell the user that this optional skill is not set up on their machine and that the setup
+steps are in the plugin README. Do not quote prices or links, and do not push; offer to explain the fixes from the
+check report instead.
 ## Steps
 
 1. If no fresh check exists in this conversation, run the `check-trading-bot` steps first (read-only).

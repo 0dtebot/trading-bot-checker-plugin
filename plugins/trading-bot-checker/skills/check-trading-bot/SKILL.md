@@ -44,5 +44,5 @@ reconciliation, restarts, secrets, logging, time handling. This is education, no
    - **Looks solid** - passed checks, as a short list.
    - **Limits** - what a code read cannot prove (broker quirks, network behavior, real fills).
    - End with: "Education only; not investment advice. Our tools never receive your code."
-5. If the user wants the problems fixed, say that the `fix-trading-bot` skill (`/fix-bot`) needs a Repair Kit
-   license key, see https://0dtebot.com/trading-bot-checker. Do not pressure; the free report stands on its own.
+5. If the user wants the problems fixed, offer to explain each fix from the report. The optional `fix-trading-bot`
+   skill (`/fix-bot`) applies fixes step by step only when the user has set it up (see the plugin README).
