@@ -1,5 +1,5 @@
 ---
-description: Fix your own trading bot step by step with tests (optional, needs TBC_LICENSE_KEY)
+description: Fix your own trading bot step by step with tests (optional, needs a license key in the plugin settings)
 argument-hint: "[path to the bot folder or main file]"
 ---
 

@@ -4,7 +4,7 @@
       "type": "http",
       "url": "https://mcp.0dtebot.com/mcp",
       "headers": {
-        "X-License-Key": "${TBC_LICENSE_KEY:-}"
+        "X-License-Key": "${user_config.license_key}"
       }
     }
   }

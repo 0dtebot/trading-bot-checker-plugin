@@ -1,6 +1,6 @@
 ---
 name: fix-trading-bot
-description: Optional step-by-step fixer for the user's own Python trading bot. Needs a license key in the TBC_LICENSE_KEY environment variable; then follows the kit_start plan from the 0dtebot MCP server to fix safety problems (exits, reconciliation, order handling, secrets) one at a time with tests, without touching the strategy or enabling live trading.
+description: Optional step-by-step fixer for the user's own Python trading bot. Needs a license key set in the plugin settings (license_key); then follows the kit_start plan from the 0dtebot MCP server to fix safety problems (exits, reconciliation, order handling, secrets) one at a time with tests, without touching the strategy or enabling live trading.
 when_to_use: The user asks to fix, repair or harden their own trading bot after a check, or mentions the Repair Kit or a license key.
 argument-hint: "[path to the bot folder or main file]"
 disable-model-invocation: true
@@ -25,8 +25,8 @@ Education only; not investment advice. You are changing the user's OWN bot, in t
 ## Step 0 - license check
 
 The kit tools (`kit_start`, `kit_diagnose`, `kit_recipe`, `kit_adapter`, `kit_tests`, `kit_changelog`) serve content
-only when a valid license key is sent in the `X-License-Key` header. This plugin sends the value of the environment
-variable `TBC_LICENSE_KEY`. `kit_info` and `kit_setup_help` work without a key.
+only when a valid license key is sent in the `X-License-Key` header. This plugin sends the license_key value from its
+plugin settings. `kit_info` and `kit_setup_help` work without a key.
 
 Call `kit_start` first. If it is not in your tool list, or it returns `"error": "license_required"` (or another
 license error), stop and tell the user that this optional skill is not set up on their machine and that the setup

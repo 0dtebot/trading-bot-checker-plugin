@@ -33,19 +33,10 @@ You can also just ask: "check my trading bot".
 
 ## Repair Kit license (paid, optional)
 
-Buy the Repair Kit at https://0dtebot.com/trading-bot-checker, then set the key in the shell that starts Claude Code
-and restart Claude Code:
-
-```
-# macOS / Linux
-export TBC_LICENSE_KEY="your-key"
-
-# Windows PowerShell (new terminals)
-setx TBC_LICENSE_KEY "your-key"
-```
-
-The plugin sends it to https://mcp.0dtebot.com/mcp in the `X-License-Key` header. Without it, only the free tools
-appear. Never paste the key into the chat.
+The optional `/fix-bot` skill needs a Repair Kit license (details at https://0dtebot.com/trading-bot-checker).
+Enter the key in the plugin's settings (`license_key`, stored as a sensitive value by Claude Code) when you
+enable or configure the plugin. The plugin sends it to https://mcp.0dtebot.com/mcp in the `X-License-Key` header.
+Leave it empty to use the free check only. Never paste the key into the chat.
 
 ## Other AI tools
 
