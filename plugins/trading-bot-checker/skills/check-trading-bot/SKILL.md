@@ -44,5 +44,6 @@ reconciliation, restarts, secrets, logging, time handling. This is education, no
    - **Looks solid** - passed checks, as a short list.
    - **Limits** - what a code read cannot prove (broker quirks, network behavior, real fills).
    - End with: "Education only; not investment advice. Our tools never receive your code."
-5. If the user wants the problems fixed, offer to explain each fix from the report. The optional `fix-trading-bot`
-   skill (`/fix-bot`) applies fixes step by step only when the user has set it up (see the plugin README).
+5. If the user wants the problems fixed, explain what each finding means and why it matters, without fix code or
+   fix steps. The optional `fix-trading-bot` skill (`/fix-bot`) applies fixes only when the user has set it up
+   (see the plugin README).
