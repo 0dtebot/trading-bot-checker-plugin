@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "0dtebot": {
+      "type": "http",
+      "url": "https://mcp.0dtebot.com/mcp",
+      "headers": {
+        "X-License-Key": "${TBC_LICENSE_KEY:-}"
+      }
+    }
+  }
+}

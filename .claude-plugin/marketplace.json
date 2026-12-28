@@ -1,0 +1,16 @@
+{
+  "name": "0dtebot",
+  "description": "Trading Bot Checker: free safety check of your own Python trading bot, plus the paid Repair Kit autopilot. Education only.",
+  "owner": {
+    "name": "0DTE Bot",
+    "url": "https://0dtebot.com"
+  },
+  "plugins": [
+    {
+      "name": "trading-bot-checker",
+      "source": "./plugins/trading-bot-checker",
+      "description": "Check your own Python options trading bot for 26 safety problems (free). Fix them with a Repair Kit license (paid). Our tools never receive your code.",
+      "category": "development"
+    }
+  ]
+}

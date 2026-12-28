@@ -1,0 +1,13 @@
+{
+  "name": "trading-bot-checker",
+  "displayName": "Trading Bot Checker",
+  "version": "0.1.0",
+  "description": "Checks your own Python options trading bot for 26 safety problems (free) and, with a Repair Kit license, walks your AI through fixing them. Diagnosis and repair of bot mechanics only: no strategy changes, no signals. Education only; not investment advice.",
+  "author": {
+    "name": "0DTE Bot",
+    "url": "https://0dtebot.com"
+  },
+  "homepage": "https://0dtebot.com/trading-bot-checker",
+  "repository": "https://github.com/0dtebot/trading-bot-checker-plugin",
+  "keywords": ["trading-bot", "options", "safety", "code-review", "python"]
+}
